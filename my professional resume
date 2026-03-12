@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title> My Proffesional Resume</title>
+        <style>
+            /*Using CSS to handle color and size as per the task requirements*/
+            body{
+                font-family: Arial,  sans-serif;
+                line-height: 1.6;
+                color: #333333;
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 50px;
+            }
+            h1{
+                color: #2c3e50;
+            }
+            h2{
+                color: #e67e22;
+                font-size: 24px;
+                margin-top: 20px;
+            }
+            a{
+                color: #2980b9;
+                text-decoration: none;
+            }
+            .box{
+                height: 800px;
+                width: 800px;
+                background: #dce6cf;
+                border: 2px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <Div class="box">
+            <h1>Anupama Singh</h1>
+            <div class = "contact-info">
+                Email: <a href="anupamasingh70846@gmai.com">anupamasingh70846@gmail.com</a>
+                Linkedin:<a href="https://linkedin.com/in/Anupama Singh"target="_blank">linkeddin.com/in/johndoe</a>
+            </div>
+            <p>A highly motivated student specializing in web developmentand design</p>
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Bachelor of Technology</strong>-Computer Science,2026</li>
+                <li><strong>High School</strong>-SCIENCE Stream,2022</li>
+            </ul>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>HTML5& CSS3</li>
+                <li> JavaScript(ES6+)</li>
+                <li> Responsive Web Design</li>
+                <li>JSON Data Handling</li>
+            </ul>
+            <h2>Projects</h2>
+            <ul>
+                <li>
+                    <strong>College Website:</strong>Designed a multi-frame college portal with navigation.
+                </li>
+                <li>
+                    <strong>Inventory System:</strong> Created a supermarket interfaceusing internal CSS.
+                </li>
+            </ul>
+        </Div>
+    </body>
+</html>
